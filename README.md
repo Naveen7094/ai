@@ -47,4 +47,81 @@ function login() {
 </script>
 
 </body>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard | AI Fertilizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>AI Based Fertilizer Recommendation System</h1>
+
+<div class="recommend-box">
+    <input type="number" id="nitrogen" placeholder="Nitrogen (N)">
+    <input type="number" id="phosphorus" placeholder="Phosphorus (P)">
+    <input type="number" id="potassium" placeholder="Potassium (K)">
+    <input type="number" id="ph" placeholder="Soil pH">
+    <button onclick="recommend()">Recommend Fertilizer</button>
+
+    <h3 id="result"></h3>
+</div>
+
+<h2>Available Fertilizer Products</h2>
+
+<div class="product-container">
+
+    <div class="product">
+        <img src="images/urea.jpg">
+        <h3>Urea</h3>
+        <p>High Nitrogen Fertilizer</p>
+    </div>
+
+    <div class="product">
+        <img src="images/dap.jpg">
+        <h3>DAP</h3>
+        <p>Rich in Phosphorus</p>
+    </div>
+
+    <div class="product">
+        <img src="images/npk.jpg">
+        <h3>NPK 20-20-20</h3>
+        <p>Balanced Nutrients</p>
+    </div>
+
+    <div class="product">
+        <img src="images/potash.jpg">
+        <h3>Potash</h3>
+        <p>High Potassium</p>
+    </div>
+
+    <div class="product">
+        <img src="images/organic.jpg">
+        <h3>Organic Compost</h3>
+        <p>Improves Soil Health</p>
+    </div>
+
+    <div class="product">
+        <img src="images/biofertilizer.jpg">
+        <h3>Bio Fertilizer</h3>
+        <p>Eco Friendly Nutrients</p>
+    </div>
+
+    <div class="product">
+        <img src="images/micronutrient.jpg">
+        <h3>Micronutrient Mix</h3>
+        <p>Zinc, Iron & Boron Rich</p>
+    </div>
+
+    <div class="product">
+        <img src="images/vermicompost.jpg">
+        <h3>Vermicompost</h3>
+        <p>Organic Soil Conditioner</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
 </html>
