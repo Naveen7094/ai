@@ -209,3 +209,9 @@ function recommend() {
 
     document.getElementById("result").innerHTML = result;
 }
+git init
+git add .
+git commit -m "Initial Commit - AI Fertilizer System"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/AI-Fertilizer-Recommendation-System.git
+git push -u origin main
