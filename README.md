@@ -182,3 +182,30 @@ button:hover {
     width: 100%;
     height: 150px;
 }
+function recommend() {
+
+    let n = parseInt(document.getElementById("nitrogen").value);
+    let p = parseInt(document.getElementById("phosphorus").value);
+    let k = parseInt(document.getElementById("potassium").value);
+    let ph = parseFloat(document.getElementById("ph").value);
+
+    let result = "";
+
+    if(n < 50) {
+        result = "Recommended: Urea (High Nitrogen)";
+    }
+    else if(p < 40) {
+        result = "Recommended: DAP (High Phosphorus)";
+    }
+    else if(k < 40) {
+        result = "Recommended: Potash (High Potassium)";
+    }
+    else if(ph < 6) {
+        result = "Recommended: Organic Compost";
+    }
+    else {
+        result = "Recommended: NPK 20-20-20";
+    }
+
+    document.getElementById("result").innerHTML = result;
+}
