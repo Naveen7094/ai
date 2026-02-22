@@ -124,4 +124,61 @@ function login() {
 <script src="script.js"></script>
 </body>
 </html>
-</html>
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+.login-body {
+    background: linear-gradient(to right, green, lightgreen);
+}
+
+.login-box {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    margin: 150px auto;
+    border-radius: 10px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkgreen;
+}
+
+.recommend-box {
+    margin: 30px;
+}
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product {
+    background: white;
+    width: 220px;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.product img {
+    width: 100%;
+    height: 150px;
+}
